@@ -3,18 +3,39 @@
   "version": "1.0.0",
   "main": "index.ts",
   "dependencies": {
+    "@babel/core": "^7.29.7",
+    "@react-native-async-storage/async-storage": "2.2.0",
+    "@react-navigation/native": "^7.5.2",
+    "@react-navigation/native-stack": "^7.21.1",
     "expo": "~58.1.0",
     "expo-status-bar": "~58.0.5",
+    "nativewind": "^4.2.7",
     "react": "19.3.0",
-    "react-native": "0.88.1"
+    "react-native": "0.88.2",
+    "react-native-gesture-handler": "~3.3.0",
+    "react-native-reanimated": "4.7.1",
+    "react-native-safe-area-context": "~5.11.1",
+    "react-native-screens": "~4.31.0",
+    "react-native-svg": "15.16.0",
+    "react-native-worklets": "0.13.0",
+    "react-redux": "^9.3.1",
+    "redux": "^5.0.1",
+    "redux-logger": "^3.0.6",
+    "redux-observable": "^3.0.0-rc.3",
+    "rxjs": "^7.8.2",
+    "ssw-reducers": "git+ssh://git@github.com:starsellersworld/ssw-reducers.git#react-native"
   },
   "devDependencies": {
     "@types/react": "~19.3.0",
+    "@types/redux-logger": "^3.0.13",
+    "babel-preset-expo": "^58.0.29",
+    "tailwindcss": "^3.4.19",
     "typescript": "~6.0.3"
   },
   "scripts": {
     "start": "expo start",
     "android": "expo start --android",
+    "reinstall": "rm -rf node_modules && rm package-lock.json && npm install",
     "ios": "expo start --ios",
     "web": "expo start --web"
   },
